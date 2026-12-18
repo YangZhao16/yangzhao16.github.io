@@ -16,6 +16,9 @@ Note: * - corresponding author.
 
   
 ## Journal papers:
+[23] <b>A fully implicit hydro-mechanical-chemical framework for investigating transport-controlled dissolution and mechanical weakening in carbonate rocks</b>  
+Tang Z., Zhou S., <b>Zhao Y.</b>\*. Submitted to <i>International Journal of Rock Mechanics and Mining Sciences</i>, under review.
+
 [22] <b>Early-Time Permeability Estimation from Radial Fall-Off Tests via the Integral-Balance Method</b>  
 Nguyen A.T.,Asem P., <b>Zhao Y.</b>, Niu Y.,  Bazant Z.P.\*. Submitted to <i>Rock Mechanics and Rock Engineering</i>, under review.
 
