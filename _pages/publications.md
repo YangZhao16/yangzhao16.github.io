@@ -16,6 +16,9 @@ Note: * - corresponding author.
 
   
 ## Journal papers:
+[24] <b>An Iso-Strain Dual-Constituent Constitutive Model for THMC Analysis of Methane Hydrate-Bearing Sediments</b>  
+Tang Z., Zhang Q.\*, <b>Zhao Y.</b>\*. Submitted to <I>Computers and Geotechnics</i>, under review.
+
 [23] <b>A fully implicit hydro-mechanical-chemical framework for investigating transport-controlled dissolution and mechanical weakening in carbonate rocks</b>  
 Tang Z., Zhou S., <b>Zhao Y.</b>\*. Submitted to <i>International Journal of Rock Mechanics and Mining Sciences</i>, under review.
 
